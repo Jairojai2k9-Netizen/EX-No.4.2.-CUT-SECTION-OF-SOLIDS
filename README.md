@@ -33,12 +33,14 @@ PROCEDURE
 
 INPUT
 
-<img width="870" height="618" alt="Screenshot 2026-12-06 182054" src="https://github.com/user-attachments/assets/5dfc3653-c25a-4f76-a7a3-5a511b2bfa3c" />
+
+<img width="849" height="626" alt="Screenshot 2026-12-08 184054" src="https://github.com/user-attachments/assets/95b713ac-e173-459b-a01c-f7f1cedd3d85" />
 
 
 OUTPUT
 
-The completed three-dimensional solid model along with its sectional view.
+<img width="529" height="749" alt="Screenshot 2026-12-08 183727" src="https://github.com/user-attachments/assets/0aa27856-beb0-482a-ac59-e5687516e030" />
+
 
 RESULT
 
